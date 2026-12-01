@@ -26,7 +26,8 @@
   "Fac-Habitat Pierre Ringenbach (Sceaux)": {
     "badge": "Dispo à venir",
     "units": {
-      "T1 BIS": "A venir"
+      "T1 BIS": "A venir",
+      "T1": "Complet"
     }
   },
   "Fac-Habitat Val de Bièvre (Gentilly)": {
@@ -45,9 +46,9 @@
   "Fac-Habitat Gondoles (Choisy-le-Roi)": {
     "badge": "Complet",
     "units": {
-      "T1": "Complet",
-      "T2": "Complet"
+      "T2": "Complet",
+      "T1": "Complet"
     }
   },
-  "_maj": "2026-12-01T11:31:12+00:00"
+  "_maj": "2026-12-01T12:01:27+00:00"
 }
