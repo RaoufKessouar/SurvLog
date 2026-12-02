@@ -26,7 +26,7 @@
   "Fac-Habitat Pierre Ringenbach (Sceaux)": {
     "badge": "Dispo à venir",
     "units": {
-      "T1 BIS": "A venir",
+      "T1 Bis": "Complet",
       "T1": "Complet"
     }
   },
@@ -50,5 +50,5 @@
       "T2": "Complet"
     }
   },
-  "_maj": "2026-12-02T13:31:14+00:00"
+  "_maj": "2026-12-02T13:49:46+00:00"
 }
