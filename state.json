@@ -24,7 +24,7 @@
     }
   },
   "Fac-Habitat Pierre Ringenbach (Sceaux)": {
-    "badge": "Dispo à venir",
+    "badge": "Complet",
     "units": {
       "T1 Bis": "Complet",
       "T1": "Complet"
@@ -38,7 +38,7 @@
     }
   },
   "Fac-Habitat Jean Jaurès (Ivry-sur-Seine)": {
-    "badge": "Complet",
+    "badge": "Dispo à venir",
     "units": {
       "T1": "Complet"
     }
@@ -46,9 +46,9 @@
   "Fac-Habitat Gondoles (Choisy-le-Roi)": {
     "badge": "Complet",
     "units": {
-      "T1": "Complet",
-      "T2": "Complet"
+      "T2": "Complet",
+      "T1": "Complet"
     }
   },
-  "_maj": "2026-12-03T10:01:30+00:00"
+  "_maj": "2026-12-03T10:31:16+00:00"
 }
