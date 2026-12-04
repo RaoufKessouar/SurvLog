@@ -46,9 +46,9 @@
   "Fac-Habitat Gondoles (Choisy-le-Roi)": {
     "badge": "Complet",
     "units": {
-      "T1": "Complet",
-      "T2": "Complet"
+      "T2": "Complet",
+      "T1": "Complet"
     }
   },
-  "_maj": "2026-12-04T07:01:28+00:00"
+  "_maj": "2026-12-04T07:31:12+00:00"
 }
