@@ -12,7 +12,7 @@
     }
   },
   "Fac-Habitat Erwin Guldner (Sceaux)": {
-    "badge": "Dispo à venir",
+    "badge": "Complet",
     "units": {
       "T1": "Complet"
     }
@@ -26,7 +26,6 @@
   "Fac-Habitat Pierre Ringenbach (Sceaux)": {
     "badge": "Complet",
     "units": {
-      "T1 Bis": "Complet",
       "T1": "Complet"
     }
   },
@@ -38,7 +37,7 @@
     }
   },
   "Fac-Habitat Jean Jaurès (Ivry-sur-Seine)": {
-    "badge": "Dispo à venir",
+    "badge": "Complet",
     "units": {
       "T1": "Complet"
     }
@@ -50,5 +49,5 @@
       "T1": "Complet"
     }
   },
-  "_maj": "2026-12-04T08:01:32+00:00"
+  "_maj": "2026-12-04T08:39:39+00:00"
 }
