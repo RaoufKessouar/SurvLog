@@ -38,7 +38,7 @@
     }
   },
   "Fac-Habitat Jean Jaurès (Ivry-sur-Seine)": {
-    "badge": "Complet",
+    "badge": "Dispo à venir",
     "units": {
       "T1": "A venir"
     }
@@ -46,9 +46,9 @@
   "Fac-Habitat Gondoles (Choisy-le-Roi)": {
     "badge": "Complet",
     "units": {
-      "T2": "Complet",
-      "T1": "Complet"
+      "T1": "Complet",
+      "T2": "Complet"
     }
   },
-  "_maj": "2026-12-17T01:01:27+00:00"
+  "_maj": "2026-12-17T01:31:12+00:00"
 }
