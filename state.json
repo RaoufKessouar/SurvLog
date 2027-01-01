@@ -12,13 +12,13 @@
     }
   },
   "Fac-Habitat Erwin Guldner (Sceaux)": {
-    "badge": "Dispo à venir",
+    "badge": "Complet",
     "units": {
       "T1": "Complet"
     }
   },
   "Fac-Habitat Julie Victoire Daubié (Malakoff)": {
-    "badge": "Dispo à venir",
+    "badge": "Complet",
     "units": {
       "T1": "Complet"
     }
@@ -39,7 +39,7 @@
     }
   },
   "Fac-Habitat Jean Jaurès (Ivry-sur-Seine)": {
-    "badge": "Dispo à venir",
+    "badge": "Complet",
     "units": {
       "T1": "Complet"
     }
@@ -51,5 +51,5 @@
       "T2": "Complet"
     }
   },
-  "_maj": "2027-01-01T03:01:36+00:00"
+  "_maj": "2027-01-01T03:31:22+00:00"
 }
